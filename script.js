@@ -44,20 +44,20 @@ const audio2=new Audio('asserta/alright.mp3');
 //         });
 //     });
 // }
-// let cards = document.querySelectorAll('.card');
+let cards = document.querySelectorAll('.card');
 
-// cards.forEach((card) =>{
-//     let btn = card.querySelector('button');
-//     card.addEventListener('mouseover', () => {
-//         // audio1.play();
-//         btn.style.display='block';
-//     });
-//     card.addEventListener('mouseout', () => {
-//         // audio1.pause();
-//         audio1.currentTime=0;
-//         btn.style.display='none';
-//     });
-// });
+cards.forEach((card) =>{
+    let btn = card.querySelector('button');
+    card.addEventListener('mouseover', () => {
+        // audio1.play();
+        btn.style.display='block';
+    });
+    card.addEventListener('mouseout', () => {
+        // audio1.pause();
+        // audio1.currentTime=0;
+        btn.style.display='none';
+    });
+});
 
 // document.addEventListener('click', () => {
 //     wakesounds();
